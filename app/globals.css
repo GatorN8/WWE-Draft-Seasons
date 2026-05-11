@@ -21,3 +21,11 @@ input,select,textarea{background:#fff;color:#111}button{background:#d4af37;color
 .avatar{height:42px;width:42px;border-radius:50%;display:grid;place-items:center;background:#d4af37;color:#111;font-weight:950}
 .statline{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:22px}
 .news-item{padding:12px;border-left:4px solid #d4af37;border-radius:14px;background:rgba(255,255,255,.07)}
+
+details summary{list-style:none}
+details summary::-webkit-details-marker{display:none}
+.article-grid{display:grid;gap:12px;margin-top:16px}
+.article-card{border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px;background:rgba(255,255,255,.075)}
+.article-card a{text-decoration:underline;text-underline-offset:3px}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#f5d76e;font-weight:900}
+.resource-link{display:flex;justify-content:space-between;gap:12px;align-items:center}
